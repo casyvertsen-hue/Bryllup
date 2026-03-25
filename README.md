@@ -1,8 +1,6 @@
 # Bryllup
-Bryllupsplanlegging
 
 
-<!DOCTYPE html>
 <html lang="no">
 <head>
   <meta charset="UTF-8">
@@ -23,9 +21,9 @@ Bryllupsplanlegging
 <body>
 
 <header>
-  <h1>Lillie & [Navn]</h1>
+  <h1> Åshild & Cedrick </h1>
   <p>Vi gifter oss!</p>
-  <p><strong>Dato:</strong> <span id="wedding-date">2026-06-20</span></p>
+  <p><strong>Dato:</strong> <span id="wedding-date">2026-08-15</span></p>
   <div id="countdown"></div>
 </header>
 
@@ -45,8 +43,14 @@ Bryllupsplanlegging
   </div>
 
   <div class="box">
-    <h2>Kart 📍</h2>
-    <iframe src="https://www.google.com/maps?q=Oslo&output=embed"></iframe>
+    <h2>Kart til Kirke 📍</h2>
+    <iframe src="https://www.google.com/maps?q=Vestbygda+kapell&output=embed"></iframe>
+    <p>Endre kartet ved å bytte ut "Oslo" i lenken</p>
+  </div>
+
+<div class="box">
+    <h2>Kart til Festen 📍</h2>
+    <iframe src="https://www.google.com/maps?q=Spind+grendehus+AL&output=embed"></iframe>
     <p>Endre kartet ved å bytte ut "Oslo" i lenken</p>
   </div>
 
